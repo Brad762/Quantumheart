@@ -1,35 +1,20 @@
-# Quantum Heart Pendant Review — GitHub Pages
+# Quantum Heart GitHub Pages Website
 
-A responsive, static review website built with HTML and CSS. The `assets/` folder contains the two supplied product images.
+This is the complete website package for:
+https://brad762.github.io/Quantumheart/
 
-## Publish with GitHub Pages
+## Included
+- `index.html` — complete review page, with SEO metadata and the affiliate CTA
+- `styles.css` — responsive black-and-red website design
+- `assets/quantum-heart-pendant-review.jpg` — main product image
+- `assets/quantum-heart-three-led-lights.jpg` — rear LED product image
 
-1. Create a new GitHub repository (or open the repository you want to use).
-2. Extract this ZIP file.
-3. Upload **the contents** of the extracted folder to the repository root. Make sure `index.html`, `styles.css`, and `assets/` are at the top level.
-4. In GitHub, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select the `main` branch and `/ (root)`, then save.
-7. Wait for GitHub Pages to publish the site.
+## Publish / replace your existing website
+1. Download and extract this ZIP.
+2. Open your GitHub repository: https://github.com/brad762/Quantumheart
+3. Upload the files and folders from inside the extracted folder to the repository root.
+4. If GitHub asks, replace the existing `index.html` and `styles.css`.
+5. Ensure the `assets` folder is uploaded with both JPG images inside it.
+6. Commit the changes and wait for GitHub Pages to deploy.
 
-## Important: update the canonical URL
-
-In `index.html`, replace:
-
-`https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/`
-
-with your actual published website URL.
-
-## Before publishing
-
-- Confirm the affiliate link and current offer terms.
-- Verify package prices; promotional prices can change.
-- Review the content and disclosures for your own site.
-- The product specifications in this template are described as advertised, not independently tested.
-- This is informational content, not medical advice.
-
-## Files
-
-- `index.html` — page content and SEO metadata
-- `styles.css` — responsive black-and-red design
-- `assets/` — supplied Quantum Heart images
+Important: Keep the `assets` folder at the same level as `index.html`. The image paths in the page are relative and match this folder structure.
